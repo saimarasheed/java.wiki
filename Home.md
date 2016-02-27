@@ -3,7 +3,7 @@
 A class, in the content of java , are templates that are used to create objects, and to define data types and methods. Core properties include the data types and methods that may be used by the objects. All class objects should have the basic class properties. Classes are categories, and objects are items within each category.
 parts of a classes
 
-**modifier **
+**modifier**
 
 **class name **
 
@@ -53,9 +53,7 @@ java has a numbers of access modifiers to set access levels for classes, variabl
 
 1. visible to the word (public)
 
-1. visible to the package and all subclasses (protected)
-
-**Default Access Modifier **
+**Default Access Modifier**
 
 default access modifier means we do not explicitly declares an access modifier for a class, field, methods, etc.
 
