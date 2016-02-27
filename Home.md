@@ -3,15 +3,15 @@
 A class, in the content of java , are templates that are used to create objects, and to define data types and methods. Core properties include the data types and methods that may be used by the objects. All class objects should have the basic class properties. Classes are categories, and objects are items within each category.
 parts of a classes
 
-*** modifier **
+**modifier **
 
-*** class name **
+**class name **
 
-*** keywords**
+**keywords**
 
-*** class body**
+**class body**
 
-*** curly brackets{}**
+**curly brackets{}**
 
 ## Q.No 2: Difference between local and class variables.
 
@@ -34,7 +34,7 @@ java constructor is invoked at the time of object creation.At constructor the va
 **Types of java constructor**
 
 1. default of java constructor
-1.  
+  
 1. Parameterized constructor
 
 ## Q.No 4: What is getter and setter?
