@@ -27,4 +27,11 @@ visible to the package (default)
 visible to the class only (private)
 visible to the word (public)
 visible to the package and all subclasses (protected)
- 
+Default Access Modifier 
+default access modifier means we do not explicitly declares an access modifier for a class, field, methods, etc.
+Private Access Modifier
+methods, variables and constructor that are declared private can only be accessed within the declared class modifier.
+Public Access Modifier
+a class, method, constructor, interface, etc declared public can be accessed from any other class belonging to the java universe.
+Protected Access Modifier
+variables, methods and constructors which are declared protected in a superclass can be accessed only by the subclasses in other package or any class within the package of the protected member's class.
